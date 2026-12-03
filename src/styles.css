@@ -117,7 +117,7 @@ body { overflow-x: hidden; }
 
 /* Home: promo, team */
 .lead.center { text-align: center; }
-.team { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
+.team { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 30px; }
 .member img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; margin-bottom: 16px; }
 .member h4 { font-size: 22px; margin-bottom: 8px; }
 .member p { color: var(--muted); font-size: 15px; }
@@ -166,7 +166,7 @@ body { overflow-x: hidden; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .gallery { grid-template-columns: repeat(3, 1fr); }
-  .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
 }
 @media (max-width: 767px) {
   .topbar-in { flex-direction: column; gap: 0; text-align: center; }
