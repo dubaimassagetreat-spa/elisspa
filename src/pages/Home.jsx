@@ -58,7 +58,6 @@ export default function Home() {
             <ServiceCard key={s.slug} s={s} />
           ))}
         </div>
-        <p className="promo">-20% discount for the hotel guests during Ramadan month</p>
       </section>
 
       <section className="section wrap" id="therapists">
