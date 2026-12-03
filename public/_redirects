@@ -1,0 +1,32 @@
+# 301 redirects carried over from Yoast SEO Premium (WordPress)
+/tension-relaxation-massage /services/relaxation-massage-in-dubai/ 301
+/tension-relaxation-massage/ /services/relaxation-massage-in-dubai/ 301
+/essential-oil-aroma-massage /services/oil-aroma-massage-dubai/ 301
+/essential-oil-aroma-massage/ /services/oil-aroma-massage-dubai/ 301
+/hot-stone-enjoyment-massage /services/hot-stone-massage-in-dubai/ 301
+/hot-stone-enjoyment-massage/ /services/hot-stone-massage-in-dubai/ 301
+/signature-bamboo-fusion-massage /services/bamboo-massage-dubai/ 301
+/signature-bamboo-fusion-massage/ /services/bamboo-massage-dubai/ 301
+/traditional-thai-stretching-massage /services/traditional-thai-massage-in-dubai/ 301
+/traditional-thai-stretching-massage/ /services/traditional-thai-massage-in-dubai/ 301
+/moroccan-bath-body-ritual /services/moroccan-bath-dubai/ 301
+/moroccan-bath-body-ritual/ /services/moroccan-bath-dubai/ 301
+/gallery /our-therapists/ 301
+/gallery/ /our-therapists/ 301
+# Old menu links (/services/<old-slug>/) used on the WordPress site
+/services/tension-relaxation-massage/ /services/relaxation-massage-in-dubai/ 301
+/services/essential-oil-aroma-massage/ /services/oil-aroma-massage-dubai/ 301
+/services/hot-stone-enjoyment-massage/ /services/hot-stone-massage-in-dubai/ 301
+/services/signature-bamboo-fusion-massage/ /services/bamboo-massage-dubai/ 301
+/services/traditional-thai-stretching-massage/ /services/traditional-thai-massage-in-dubai/ 301
+/services/moroccan-bath-body-ritual/ /services/moroccan-bath-dubai/ 301
+# Therapist profile pages no longer exist on their own
+/cmsms_profile/* /#therapists 301
+# WordPress system URLs
+/wp-admin/* / 301
+/wp-login.php / 301
+/feed/ / 301
+/services/ /#services 301
+/page-sitemap.xml /sitemap.xml 301
+/services-sitemap.xml /sitemap.xml 301
+/sitemap_index.xml /sitemap.xml 301
