@@ -176,7 +176,8 @@ body { overflow-x: hidden; }
   .hero { min-height: 60vh; }
   .map { height: 380px; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
-  .team, .book-links { grid-template-columns: minmax(0, 1fr); }
+  .book-links { grid-template-columns: minmax(0, 1fr); }
+  .team { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   body { background-attachment: scroll; }
   .btn-row .btn { flex: 1; text-align: center; }
 }
